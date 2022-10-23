@@ -27,3 +27,5 @@ Some work has been forks by [Github Members](https://github.com/javaee/javahelp/
 1. 1. https://github.com/rbuj/javahelp
 1. 1. https://github.com/sorghumking/javahelp
 1. https://github.com/ebresie/javahelp
+
+One possible alternative is [Oracle Help](https://docs.oracle.com/middleware/1213/jdev/api-reference-ohj/overview-summary.html) which is associated with [JDeveloper](https://docs.oracle.com/middleware/1213/jdev/)
