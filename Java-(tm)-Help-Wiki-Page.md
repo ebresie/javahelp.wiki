@@ -1,5 +1,6 @@
 Welcome to the javahelp wiki!
 
+# Introduction
 From [JavaHelp](https://en.m.wikipedia.org/wiki/JavaHelp) 
 `JavaHelp is both an application and a format for [online help](https://en.wikipedia.org/wiki/Online_help) files that can be displayed by the [Java](https://en.wikipedia.org/wiki/Java_(programming_language))Help browser. It is written in Java, and is mainly used in Java applications. It can be used for any application and it does require the overhead of the [JRE](https://en.wikipedia.org/wiki/JRE) to load.
 
@@ -9,7 +10,7 @@ The [GUI](https://en.wikipedia.org/wiki/GUI) uses a tri-pane layout, with a [too
 
 The Java Help API spec is defined as part of [JSR-97](https://www.jcp.org/en/jsr/detail?id=97).
 
-The current status
+# The current status
 
 The [JavaHelp Wiki page](https://en.wikipedia.org/wiki/JavaHelp) seems to imply it was donated / opened sources to github as part of the [Java EE JavaHelp](https://github.com/javaee/javahelp) project. However, this project is read only and has been archived.
 
