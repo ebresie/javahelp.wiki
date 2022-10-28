@@ -1,9 +1,5 @@
 Welcome to the javahelp wiki!
 
-I am attempted to use the project to bring in recent fork changes and see if this can become a viable alternative
-
-Forks include
-* https://github.com/jtulach/javahelp
 
 From [Stackoverflow Thread](https://stackoverflow.com/questions/73926976/what-is-the-current-status-of-javahelp-java-api)
 > [java help](https://stackoverflow.com/questions/tagged/java)[javahelp](https://stackoverflow.com/questions/tagged/javahelp)
@@ -33,4 +29,12 @@ From [Stackoverflow Thread](https://stackoverflow.com/questions/73926976/what-is
 
 Alternatives
 [Oracle Help](https://docs.oracle.com/middleware/1213/jdev/api-reference-ohj/overview-summary.html) which is associated with [JDeveloper](https://docs.oracle.com/middleware/1213/jdev/)
-https://lists.apache.org/thread/lchvr0kg8mzxgomjgwq0h402o3j941fh
+[Student Project for New Help Viewer](https://lists.apache.org/thread/lchvr0kg8mzxgomjgwq0h402o3j941fh)
+
+Community Updates
+I am attempted to use the project to bring in recent fork changes and see if this can become a viable alternative
+
+Forks include
+* https://github.com/jtulach/javahelp
+* https://github.com/rbuj/javahelp
+* https://github.com/sorghumking/javahelp
