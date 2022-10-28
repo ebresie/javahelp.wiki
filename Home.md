@@ -1,6 +1,12 @@
 Welcome to the javahelp wiki!
 
+I am attempted to use the project to bring in recent fork changes and see if this can become a viable alternative
+
+Forks include
+* https://github.com/jtulach/javahelp
+
 From [Stackoverflow Thread](https://stackoverflow.com/questions/73926976/what-is-the-current-status-of-javahelp-java-api)
+> [java help](https://stackoverflow.com/questions/tagged/java)[javahelp](https://stackoverflow.com/questions/tagged/javahelp)
 
 
 > While reviewing old Java project code, which relied on [JavaHelp](https://en.m.wikipedia.org/wiki/JavaHelp) Java API to provide help functionality, it was unclear what the current status of this API is.
@@ -22,12 +28,9 @@ From [Stackoverflow Thread](https://stackoverflow.com/questions/73926976/what-is
 > What is the status of Java Help given transitions and upgrades presently?
 > Is there still any value in the "Java Help" API?
 > What is the alternative to this?
-> [java](https://stackoverflow.com/questions/tagged/java)[javahelp](https://stackoverflow.com/questions/tagged/javahelp)
 
 > For (3) : You might want to try Oracle Help. It is very similar to JavaHelp, but more actively maintained (I think this also answers (1) and (2) for you to some extent) – 
-> [Ken Lee](https://stackoverflow.com/users/11854986/ken-lee)
->  [Oct 2 at 16:13](https://stackoverflow.com/questions/73926976/what-is-the-current-status-of-javahelp-java-api#comment130533236_73926976) 
-> 1
-> @ken-lee assume this means [Oracle Help](https://docs.oracle.com/middleware/1213/jdev/api-reference-ohj/overview-summary.html) which is associated with [JDeveloper](https://docs.oracle.com/middleware/1213/jdev/) right? – 
-> [ebresie](https://stackoverflow.com/users/214665/ebresie)
->  [Oct 2 at 16:27](https://stackoverflow.com/questions/73926976/what-is-the-current-status-of-javahelp-java-api#comment130533404_73926976)
+
+Alternatives
+[Oracle Help](https://docs.oracle.com/middleware/1213/jdev/api-reference-ohj/overview-summary.html) which is associated with [JDeveloper](https://docs.oracle.com/middleware/1213/jdev/)
+https://lists.apache.org/thread/lchvr0kg8mzxgomjgwq0h402o3j941fh
