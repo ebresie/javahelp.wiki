@@ -27,14 +27,14 @@ From [Stackoverflow Thread](https://stackoverflow.com/questions/73926976/what-is
 
 > For (3) : You might want to try Oracle Help. It is very similar to JavaHelp, but more actively maintained (I think this also answers (1) and (2) for you to some extent) – 
 
-Alternatives
-[Oracle Help](https://docs.oracle.com/middleware/1213/jdev/api-reference-ohj/overview-summary.html) which is associated with [JDeveloper](https://docs.oracle.com/middleware/1213/jdev/)
-[Student Project for New Help Viewer](https://lists.apache.org/thread/lchvr0kg8mzxgomjgwq0h402o3j941fh)
+* Alternatives
+** [Oracle Help](https://docs.oracle.com/middleware/1213/jdev/api-reference-ohj/overview-summary.html) which is associated with [JDeveloper](https://docs.oracle.com/middleware/1213/jdev/)
+** [Student Project for New Help Viewer](https://lists.apache.org/thread/lchvr0kg8mzxgomjgwq0h402o3j941fh)
+** Forks from original java ee help github
+*** https://github.com/jtulach/javahelp
+*** https://github.com/rbuj/javahelp
+*** https://github.com/sorghumking/javahelp
 
 Community Updates
 I am attempted to use the project to bring in recent fork changes and see if this can become a viable alternative
 
-Forks include
-* https://github.com/jtulach/javahelp
-* https://github.com/rbuj/javahelp
-* https://github.com/sorghumking/javahelp
